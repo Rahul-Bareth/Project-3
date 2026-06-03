@@ -92,12 +92,20 @@ body {
  display: flex;
 }
 
+.bottom-section,
+.about,
 .contact {
-  background-color: #515603;
+  border-radius: 10px;
+  gap: 10px;
+}
+
+
+.contact {
+  background-color: #888d44;
 }
 
 .about {
-  background-color: #722300;
+  background-color: #f89266;
 }
 
 
@@ -121,9 +129,10 @@ footer {
   text-align: center;
   padding: 20px;
   text-transform: uppercase;
-  background-color: #000;
-  color: white;
+  background-color: white;
+  color: #000;
 }
+
 
 @media (max-width: 786px) {
   .hero-section {
